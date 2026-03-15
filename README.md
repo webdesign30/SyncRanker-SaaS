@@ -1,4 +1,5 @@
 # SyncRanker AI
+**[Visit the Live App at SyncRanker.com](https://syncranker.com)**
 
 An AI-powered SEO automation platform, content writer, and localized business page builder.
 
@@ -51,5 +52,9 @@ SyncRanker's architecture is designed to protect its core intellectual property‚
 *   **Secure API Calls:** The frontend authenticates users via Firebase Authentication. The resulting JWT is used to authorize all backend requests, including payment processing and AI content generation, ensuring that only authenticated and subscribed users can access paid features.
 
 *   **Credit-Based Economy:** The system uses a transactional credit model managed in Firestore. Secure Cloud Functions handle the deduction of credits for each AI-powered action, preventing client-side manipulation.
+
+## Live Demo & Access
+The platform is currently live and operating in a closed beta/production environment. 
+üåê **Website:** [syncranker.com](https://syncranker.com)
 
 This `README.md` provides a clear and professional summary of your project's technical and functional aspects, perfect for a portfolio or for onboarding future collaborators.
